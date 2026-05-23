@@ -1,0 +1,6 @@
+{
+  "name": "VPN Sécurisé",
+  "description": "Une application VPN sécurisée avec une interface simple pour protéger votre confidentialité en ligne.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
